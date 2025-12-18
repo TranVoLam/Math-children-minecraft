@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/end_game">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/comment"
+        android:textColor="@color/WhiteSmoke"
+        android:textSize="40dp"
+        android:fontFamily="@font/ems"
+        android:text="@string/lose"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <Button
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            android:id="@+id/again"
+            android:gravity="center"
+            android:text="@string/again"
+            android:fontFamily="@font/ems"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:background="@drawable/button_again"
+            android:padding="10dp"/>
+        <Button
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:id="@+id/stop"
+            android:layout_marginBottom="40dp"
+            android:text="@string/stop"
+            android:textColor="@color/GhostWhite"
+            android:fontFamily="@font/ems"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:background="@drawable/button_selector_give_up"
+            android:gravity="center"
+            android:padding="10dp"/>
+        <Button
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            android:id="@+id/next"
+            android:gravity="center"
+            android:text="@string/next"
+            android:fontFamily="@font/ems"
+            android:textStyle="bold"
+            android:textSize="40dp"
+            android:background="@drawable/button_bg_green"
+            android:padding="10dp"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

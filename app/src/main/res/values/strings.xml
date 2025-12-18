@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Toán vui vẻ</string>
+    <string name="lose">THUA KEO NÀY\n TA BÀY KEO KHÁC\n 🥰</string>
+    <string name="win">GIỎI THẬT SỰ 💯 &#128526;</string>
+    <string name="again">LÀM LẠI &#128523;</string>
+    <string name="stop">NGHỈ &#128517;</string>
+    <string name="next"> CHIẾN TIẾP &#128548;</string>
+    <string name="end">CHÚC MỪNG CẬU \nĐÃ CHIẾN THẮNG \n💯💯💯</string>
+</resources>

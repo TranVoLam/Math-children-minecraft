@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="280dp"
+    android:layout_height="250dp"
+    android:background="@drawable/window"
+    android:padding="10dp">
+
+    <RelativeLayout
+        android:layout_width="350dp"
+        android:background="@drawable/okokok"
+        android:layout_height="300dp"
+        android:padding="5dp">
+
+    <TextView
+        android:layout_marginTop="45dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        android:rotation="-5"
+        android:textColor="#8B4513"
+        android:fontFamily="@font/ems"
+        android:text="Ỏ KHÓ \nQUÁ HẢ?"
+        android:gravity="center"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/continue_fight"
+        android:textSize="25dp"
+        android:text="NHỠ TAY"
+        android:textColor="@color/WhiteSmoke"
+        android:padding="10dp"
+        android:fontFamily="@font/ems"
+        android:background="@drawable/button_bg_green"
+        android:layout_marginLeft="10dp"
+        android:layout_alignParentBottom="true" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/give_up_now"
+        android:textSize="25dp"
+        android:text="VÂNG Ạ"
+        android:textColor="@color/WhiteSmoke"
+        android:padding="10dp"
+        android:fontFamily="@font/ems"
+        android:background="@drawable/button_selector_give_up"
+        android:layout_marginRight="10dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"/>
+
+    </RelativeLayout>
+</RelativeLayout>

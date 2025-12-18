@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="WhiteSmoke">#F5F5F5</color>
+    <color name="GhostWhite">#F8F8FF</color>
+    <color name="Gray91">#E8E8E8</color>
+    <color name="Gainsboro">#DCDCDC</color>
+    <color name="Gray51">#B5B5B5</color>
+    <color name="DimGray">#696969</color>
+    <color name="green">#00EE00</color>
+    <color name="red">#FF0000</color>
+</resources>

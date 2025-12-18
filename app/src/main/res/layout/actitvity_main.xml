@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Create by Trần Võ Lâm-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background">
+
+    <!--Title-->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:id="@+id/fighting"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/let_fighting"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/fighting">
+
+        <!--Row 1-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginLeft="25dp">
+
+            <!--LEVEL 1-->
+            <ImageView
+                android:layout_width="129dp"
+                android:layout_height="165dp"
+                android:id="@+id/wood_sword"
+                android:background="@drawable/wood_sword" />
+            <ImageView
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="-15dp"
+                android:src="@drawable/lv1"/>
+            <!--LEVEL 3-->
+            <ImageView
+                android:layout_width="129dp"
+                android:layout_height="165dp"
+                android:id="@+id/stone_sword"
+                android:background="@drawable/stone_sword" />
+            <ImageView
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="-15dp"
+                android:src="@drawable/lv3"/>
+            <!--LEVEL 5-->
+            <ImageView
+                android:layout_width="129dp"
+                android:layout_height="165dp"
+                android:id="@+id/diamond_sword"
+                android:background="@drawable/diamond_sword" />
+            <ImageView
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="-15dp"
+                android:src="@drawable/lv5"/>
+        </LinearLayout>
+
+        <!--Row 2-->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_alignParentRight="true">
+
+            <!--LEVEL 2-->
+            <ImageView
+                android:layout_width="129dp"
+                android:layout_height="165dp"
+                android:id="@+id/gold_sword"
+                android:background="@drawable/gold_sword" />
+            <ImageView
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="-15dp"
+                android:src="@drawable/lv2"/>
+            <!--LEVEL 4-->
+            <ImageView
+                android:layout_width="129dp"
+                android:layout_height="165dp"
+                android:id="@+id/iron_sword"
+                android:background="@drawable/iron_sword" />
+            <ImageView
+                android:layout_width="130dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="-15dp"
+                android:src="@drawable/lv4"/>
+            <!--QUIT-->
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/run"
+                android:layout_marginTop="65dp"
+                android:textSize="40dp"
+                android:text="rút lui!"
+                android:textColor="@color/WhiteSmoke"
+                android:padding="10dp"
+                android:fontFamily="@font/ems"
+                android:background="@drawable/button_selector_give_up"/>
+        </LinearLayout>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

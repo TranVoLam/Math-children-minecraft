@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:padding="15dp"
+    android:background="@drawable/bg_help_layout">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" ĐỂ TỚ GIÚP CẬU 😇"
+            android:textColor="@color/WhiteSmoke"
+            android:textStyle="bold"
+            android:fontFamily="@font/ems"
+            android:textSize="28dp"/>
+
+        <Button
+            android:id="@+id/quit"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="20dp"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/button_bg_green"
+            android:fontFamily="@font/pixel_button"
+            android:gravity="center"
+            android:text="X"
+            android:textColor="@color/WhiteSmoke"
+            android:textSize="40dp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_child_help_layout"
+            android:padding="5dp">
+
+         <ImageView
+             android:layout_width="80dp"
+             android:layout_height="80dp"
+             android:src="@drawable/golden_apple"/>
+
+         <TextView
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:textSize="50dp"
+             android:textStyle="bold"
+             android:textColor="@color/WhiteSmoke"
+             android:fontFamily="@font/pixel_button"
+             android:text="="
+             android:layout_gravity="center_vertical"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="50dp"
+            android:textStyle="bold"
+            android:textColor="@color/WhiteSmoke"
+            android:fontFamily="@font/pixel_button"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="15dp"
+            android:text="1"
+            android:layout_gravity="center_vertical"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_child_help_layout"
+        android:layout_marginLeft="5dp"
+        android:padding="5dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/golden_apple_2"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="50dp"
+            android:textStyle="bold"
+            android:textColor="@color/WhiteSmoke"
+            android:fontFamily="@font/pixel_button"
+            android:text="="
+            android:layout_gravity="center_vertical"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="50dp"
+            android:textStyle="bold"
+            android:textColor="@color/WhiteSmoke"
+            android:fontFamily="@font/pixel_button"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="15dp"
+            android:text="2"
+            android:layout_gravity="center_vertical"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="5dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_child_help_layout"
+            android:padding="5dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/golden_apple_3"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="50dp"
+                android:textStyle="bold"
+                android:textColor="@color/WhiteSmoke"
+                android:fontFamily="@font/pixel_button"
+                android:text="="
+                android:layout_gravity="center_vertical"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="50dp"
+                android:textStyle="bold"
+                android:textColor="@color/WhiteSmoke"
+                android:fontFamily="@font/pixel_button"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="15dp"
+                android:text="3"
+                android:layout_gravity="center_vertical"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_child_help_layout"
+            android:layout_marginLeft="5dp"
+            android:padding="5dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/golden_apple_4"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="50dp"
+                android:textStyle="bold"
+                android:textColor="@color/WhiteSmoke"
+                android:fontFamily="@font/pixel_button"
+                android:text="="
+                android:layout_gravity="center_vertical"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="50dp"
+                android:textStyle="bold"
+                android:textColor="@color/WhiteSmoke"
+                android:fontFamily="@font/pixel_button"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="15dp"
+                android:text="4"
+                android:layout_gravity="center_vertical"/>
+
+        </LinearLayout>
+
+        </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/bg_child_help_layout"
+        android:layout_marginTop="5dp"
+        android:padding="5dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@drawable/golden_apple_5"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="50dp"
+            android:textStyle="bold"
+            android:textColor="@color/WhiteSmoke"
+            android:fontFamily="@font/pixel_button"
+            android:text="="
+            android:layout_gravity="center_vertical"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="50dp"
+            android:textStyle="bold"
+            android:textColor="@color/WhiteSmoke"
+            android:fontFamily="@font/pixel_button"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="15dp"
+            android:text="5"
+            android:layout_gravity="center_vertical"/>
+
+    </LinearLayout>
+
+    </LinearLayout>
